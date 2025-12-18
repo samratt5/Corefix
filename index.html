@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>FixNova Service Centre - Appliance Repair in New Town, Kolkata</title>
+    <meta name="description" content="FixNova Service Centre offers expert repair services for refrigerators, ACs, washing machines, and microwaves in New Town, Rajarhat, and Action Areas. Call now!">
+    <meta name="keywords" content="appliance repair new town, fridge repair new town, ac repair rajarhat, washing machine repair action area, microwave repair new town kolkata, FixNova Service Centre">
+    <meta name="author" content="FixNova Service Centre">
+    <meta property="og:title" content="FixNova Service Centre - New Town's Trusted Repair Experts"/>
+    <meta property="og:description" content="Expert repair for fridges, ACs, washing machines, and microwaves in New Town, Kolkata. Trusted local service."/>
+    <meta property="og:image" content="https://placehold.co/1200x630/4f46e5/ffffff?text=FixNova+New+Town"/>
+    <meta property="og:url" content="#"/>
+    <meta property="og:type" content="website"/>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* cool-gray-50 */
+        }
+        .cta-btn {
+            transition: all 0.3s ease;
+        }
+        .nav-link {
+            transition: color 0.3s, border-bottom-color 0.3s;
+            border-bottom: 2px solid transparent;
+        }
+        .nav-link.active {
+            color: #4f46e5; /* indigo-600 */
+            border-bottom-color: #4f46e5;
+        }
+        .faq-question {
+            cursor: pointer;
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-in-out;
+        }
+        .faq-item.open .faq-answer {
+            max-height: 500px; /* Adjust as needed */
+        }
+        .faq-item.open .plus-icon {
+            display: none;
+        }
+        .faq-item:not(.open) .minus-icon {
+            display: none;
+        }
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 100;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        .page-content {
+            display: none;
+        }
+        .page-content.active {
+            display: block;
+        }
+        .hero-gradient {
+            background: linear-gradient(to right, #e0e7ff, #c7d2fe);
+        }
+        .form-gradient {
+            background: linear-gradient(to right, #e0f2fe, #dbeafe);
+        }
+    </style>
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json" id="json-ld-data">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "FixNova Service Centre",
+      "image": "https://placehold.co/600x400/4f46e5/ffffff?text=FixNova+Logo",
+      "@id": "",
+      "url": "#",
+      "telephone": "+91-9876543210",
+      "priceRange": "₹₹",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Action Area 1, New Town",
+        "addressLocality": "Kolkata",
+        "postalCode": "700156",
+        "addressRegion": "WB",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 22.586,
+        "longitude": 88.460
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "New Town, Kolkata"
+      }
+    }
+    </script>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <a href="#" class="flex items-center space-x-2">
+                    <!-- Icon representing repair/nova -->
+                    <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path>
+                    </svg>
+                    <span class="text-2xl font-bold text-indigo-700">FixNova <span class="text-sm text-gray-500 font-normal block md:inline md:ml-1">Service Centre</span></span>
+                </a>
+                <nav class="hidden md:flex space-x-6">
+                    <a href="#refrigerator" class="nav-link text-gray-600 hover:text-indigo-600 pb-1 font-medium active" data-page="refrigerator">Refrigerator</a>
+                    <a href="#ac" class="nav-link text-gray-600 hover:text-indigo-600 pb-1 font-medium" data-page="ac">AC Repair</a>
+                    <a href="#washing-machine" class="nav-link text-gray-600 hover:text-indigo-600 pb-1 font-medium" data-page="washing-machine">Washing Machine</a>
+                    <a href="#microwave" class="nav-link text-gray-600 hover:text-indigo-600 pb-1 font-medium" data-page="microwave">Microwave</a>
+                </nav>
+                <a href="tel:+919876543210" class="hidden md:inline-block bg-indigo-600 text-white px-5 py-2 font-semibold rounded-md cta-btn hover:bg-indigo-700 hover:shadow-lg transform hover:-translate-y-0.5">Call Now</a>
+                <button id="mobile-menu-button" class="md:hidden text-gray-700">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+             <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden py-4">
+                <a href="#refrigerator" class="block py-2 text-center text-gray-600 nav-link active" data-page="refrigerator">Refrigerator</a>
+                <a href="#ac" class="block py-2 text-center text-gray-600 nav-link" data-page="ac">AC Repair</a>
+                <a href="#washing-machine" class="block py-2 text-center text-gray-600 nav-link" data-page="washing-machine">Washing Machine</a>
+                <a href="#microwave" class="block py-2 text-center text-gray-600 nav-link" data-page="microwave">Microwave</a>
+                <a href="tel:+919876543210" class="block mt-4 bg-indigo-600 text-white px-5 py-2 font-semibold rounded-md cta-btn hover:bg-indigo-700 text-center">Call Now</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Refrigerator Repair Page -->
+        <div id="page-refrigerator" class="page-content active">
+            <!-- Hero Section -->
+            <section class="hero-gradient">
+                <div class="container mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h1 class="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">Expert Refrigerator Repair in New Town</h1>
+                        <p class="mt-4 text-lg text-gray-700">Reliable fridge repair service exclusively for New Town, Rajarhat, and Action Areas. We fix all brands with same-day service at your doorstep.</p>
+                        <a href="#booking-form-refrigerator" class="mt-8 inline-block bg-indigo-600 text-white px-8 py-3 font-bold text-lg rounded-md cta-btn hover:bg-indigo-700 hover:shadow-xl transform hover:-translate-y-1">Book Service Now</a>
+                    </div>
+                    <div>
+                        <img src="https://placehold.co/600x400/e0e7ff/374151?text=Fridge+Repair+New+Town" alt="Professional refrigerator repair service in New Town Kolkata" class="w-full h-auto rounded-lg shadow-2xl">
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Service Overview -->
+            <section class="py-16 bg-white">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-3xl font-bold text-center mb-8">New Town's Trusted Fridge Repair Experts</h2>
+                    <div class="max-w-4xl mx-auto text-gray-600 leading-relaxed space-y-4">
+                        <p>Living in New Town, Kolkata means relying on modern conveniences. When your refrigerator breaks down, you need a local expert who understands the area. <strong class="font-semibold text-gray-800">FixNova Service Centre</strong> specializes in refrigerator repair specifically for residents of New Town and Rajarhat. Whether you are in Action Area 1, 2, or 3, our technicians can reach you quickly.</p>
+                        <p>We offer specialized <strong class="font-semibold text-gray-800">refrigerator repair in New Town</strong> for all major brands including Samsung, LG, and Whirlpool. Our team carries genuine parts suitable for the high-end appliances often found in New Town's modern apartments. From cooling issues to compressor faults, FixNova is your local partner for fast solutions.</p>
+                        <p>Why wait for technicians traveling from South Kolkata? FixNova is based locally to serve the New Town community efficiently. We provide transparent pricing and professional service, making us the preferred choice for <strong class="font-semibold text-gray-800">fridge repair in Rajarhat</strong> and surrounding tech-hubs.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Common Problems -->
+            <section class="py-16 bg-gray-50">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-3xl font-bold text-center mb-12">Common Refrigerator Problems We Fix</h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Not Cooling Adequately</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Freezer Not Cold Enough</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Water Leaking</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Strange Noises</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Ice Maker Issues</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Frost Buildup</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Cycling Too Often</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Compressor Failure</h3></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Brands & Service Areas -->
+            <section class="py-16 bg-white">
+                <div class="container mx-auto px-4 grid md:grid-cols-2 gap-12">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6 text-center">Brands We Service</h3>
+                        <div class="grid grid-cols-3 gap-4 text-center items-center">
+                           <img src="https://placehold.co/150x80/f3f4f6/6b7280?text=LG" alt="LG refrigerators" class="mx-auto grayscale hover:grayscale-0 transition-all duration-300">
+                           <img src="https://placehold.co/150x80/f3f4f6/6b7280?text=Samsung" alt="Samsung refrigerators" class="mx-auto grayscale hover:grayscale-0 transition-all duration-300">
+                           <img src="https://placehold.co/150x80/f3f4f6/6b7280?text=Whirlpool" alt="Whirlpool refrigerators" class="mx-auto grayscale hover:grayscale-0 transition-all duration-300">
+                           <img src="https://placehold.co/150x80/f3f4f6/6b7280?text=Godrej" alt="Godrej refrigerators" class="mx-auto grayscale hover:grayscale-0 transition-all duration-300">
+                           <img src="https://placehold.co/150x80/f3f4f6/6b7280?text=Haier" alt="Haier refrigerators" class="mx-auto grayscale hover:grayscale-0 transition-all duration-300">
+                           <img src="https://placehold.co/150x80/f3f4f6/6b7280?text=Hitachi" alt="Hitachi refrigerator brands" class="mx-auto grayscale hover:grayscale-0 transition-all duration-300">
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6 text-center">Areas Covered in New Town</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed font-medium">
+                            We are New Town Specialists covering:
+                        </p>
+                        <ul class="text-gray-600 text-sm leading-relaxed list-disc list-inside mt-2 grid grid-cols-2 gap-2">
+                            <li>Action Area I (AA-I)</li>
+                            <li>Action Area II (AA-II)</li>
+                            <li>Action Area III (AA-III)</li>
+                            <li>Rajarhat Main Road</li>
+                            <li>Salt Lake Sector V</li>
+                            <li>Technopolis Area</li>
+                            <li>Uniworld City</li>
+                            <li>Shapoorji Pallonji</li>
+                            <li>Eco Park & Ambuja</li>
+                            <li>DLF Newtown Heights</li>
+                            <li>Rosedale & Greenwood</li>
+                            <li>Chinar Park & City Centre 2</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Pricing Table -->
+            <section class="py-16 bg-gray-50">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-3xl font-bold text-center mb-8">Transparent Pricing</h2>
+                    <div class="overflow-x-auto max-w-4xl mx-auto bg-white shadow-lg rounded-lg">
+                        <table class="w-full text-left">
+                            <thead class="bg-gray-100">
+                                <tr>
+                                    <th class="p-4 font-semibold text-gray-700">Service Type</th>
+                                    <th class="p-4 font-semibold text-gray-700">Price (Approx.)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-t">
+                                    <td class="p-4">Visiting Charge (New Town)</td>
+                                    <td class="p-4 font-medium">₹299</td>
+                                </tr>
+                                <tr class="border-t">
+                                    <td class="p-4">Gas Refilling (Single Door)</td>
+                                    <td class="p-4 font-medium">₹1500 - ₹2500</td>
+                                </tr>
+                                 <tr class="border-t">
+                                    <td class="p-4">Gas Refilling (Double Door)</td>
+                                    <td class="p-4 font-medium">₹2000 - ₹3500</td>
+                                </tr>
+                                <tr class="border-t">
+                                    <td class="p-4">Thermostat Replacement</td>
+                                    <td class="p-4 font-medium">₹800 - ₹1500</td>
+                                </tr>
+                                <tr class="border-t">
+                                    <td class="p-4">Compressor Repair</td>
+                                    <td class="p-4 font-medium">Contact for Quote</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                     <p class="text-center mt-4 text-sm text-gray-500">*Prices tailored for New Town region. Final quote after inspection.</p>
+                </div>
+            </section>
+
+            <!-- Testimonials -->
+            <section class="py-16 bg-white">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-3xl font-bold text-center mb-12">New Town Residents Trust Us</h2>
+                    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                        <div class="bg-gray-50 p-8 text-center shadow-lg rounded-lg">
+                            <img src="https://placehold.co/100x100/cbd5e1/475569?text=User" alt="Customer testimonial" class="mx-auto w-24 h-24 mb-4 rounded-full border-4 border-white shadow-md">
+                            <p class="text-gray-600 italic">"FixNova was quick! The technician reached my apartment in Uniworld City within 2 hours. My Samsung fridge is cooling perfectly again."</p>
+                            <p class="mt-4 font-bold text-indigo-600">- Anjali S., Action Area III</p>
+                        </div>
+                        <div class="bg-gray-50 p-8 text-center shadow-lg rounded-lg">
+                             <img src="https://placehold.co/100x100/cbd5e1/475569?text=User" alt="Customer testimonial" class="mx-auto w-24 h-24 mb-4 rounded-full border-4 border-white shadow-md">
+                            <p class="text-gray-600 italic">"Hard to find reliable mechanics in New Town, but FixNova is professional. They repaired my double door fridge efficiently."</p>
+                            <p class="mt-4 font-bold text-indigo-600">- Rahul D., Greenwood Park</p>
+                        </div>
+                        <div class="bg-gray-50 p-8 text-center shadow-lg rounded-lg">
+                             <img src="https://placehold.co/100x100/cbd5e1/475569?text=User" alt="Customer testimonial" class="mx-auto w-24 h-24 mb-4 rounded-full border-4 border-white shadow-md">
+                            <p class="text-gray-600 italic">"Great service for Action Area 1 residents. Honest pricing and genuine parts used for my Whirlpool fridge."</p>
+                            <p class="mt-4 font-bold text-indigo-600">- Priya G., New Town AA-1</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Booking Form -->
+            <section id="booking-form-refrigerator" class="py-16 form-gradient">
+                 <div class="container mx-auto px-4">
+                    <div class="max-w-2xl mx-auto bg-white p-8 shadow-2xl rounded-lg">
+                        <h2 class="text-3xl font-bold text-center mb-6">Book Service in New Town</h2>
+                        <form id="whatsappForm-refrigerator">
+                            <div class="mb-4">
+                                <label for="name-refrigerator" class="block text-gray-700 font-medium mb-2">Full Name</label>
+                                <input type="text" id="name-refrigerator" class="w-full p-3 border border-gray-300 bg-gray-50 rounded-md focus:ring-2 focus:ring-indigo-500" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="phone-refrigerator" class="block text-gray-700 font-medium mb-2">Phone Number</label>
+                                <input type="tel" id="phone-refrigerator" class="w-full p-3 border border-gray-300 bg-gray-50 rounded-md focus:ring-2 focus:ring-indigo-500" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="issue-refrigerator" class="block text-gray-700 font-medium mb-2">Describe Issue & Location</label>
+                                <textarea id="issue-refrigerator" rows="4" class="w-full p-3 border border-gray-300 bg-gray-50 rounded-md focus:ring-2 focus:ring-indigo-500" placeholder="e.g., Fridge not cooling, near City Centre 2..." required></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-green-500 text-white p-4 font-bold text-lg rounded-md cta-btn hover:bg-green-600 hover:shadow-lg transform hover:-translate-y-0.5">Book via WhatsApp</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ -->
+            <section class="py-16 bg-white">
+                <div class="container mx-auto px-4 max-w-4xl">
+                    <h2 class="text-3xl font-bold text-center mb-8">Frequently Asked Questions</h2>
+                    <div class="space-y-4 faq-container">
+                        <div class="faq-item border border-gray-200 rounded-lg overflow-hidden">
+                            <div class="faq-question flex justify-between items-center p-5 bg-gray-50">
+                                <h3 class="font-semibold text-lg">Do you cover all Action Areas in New Town?</h3>
+                                <div class="text-indigo-600">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 plus-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" /></svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 minus-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 12H4" /></svg>
+                                </div>
+                            </div>
+                            <div class="faq-answer p-5 bg-white text-gray-600">
+                                <p>Yes, FixNova covers Action Area I, II, and III, as well as Rajarhat and nearby areas like Shapoorji and Eco Park. We are locally based to ensure fast response times.</p>
+                            </div>
+                        </div>
+                        <!-- ... more FAQ ... -->
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- AC Repair Page -->
+        <div id="page-ac" class="page-content">
+            <!-- Hero Section -->
+            <section class="hero-gradient">
+                <div class="container mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h1 class="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">Fast AC Repair in New Town</h1>
+                        <p class="mt-4 text-lg text-gray-700">Beat the heat with FixNova's premium AC service. Serving New Town's high-rises and residential complexes with expert cooling solutions.</p>
+                        <a href="#booking-form-ac" class="mt-8 inline-block bg-indigo-600 text-white px-8 py-3 font-bold text-lg rounded-md cta-btn hover:bg-indigo-700 hover:shadow-xl transform hover:-translate-y-1">Book AC Service</a>
+                    </div>
+                    <div>
+                        <img src="https://placehold.co/600x400/e0f2fe/0c4a6e?text=AC+Service+New+Town" alt="AC repair service in New Town" class="w-full h-auto rounded-lg shadow-2xl">
+                    </div>
+                </div>
+            </section>
+            
+             <!-- Service Overview -->
+            <section class="py-16 bg-white">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-3xl font-bold text-center mb-8">New Town's Premier AC Service Centre</h2>
+                    <div class="max-w-4xl mx-auto text-gray-600 leading-relaxed space-y-4">
+                        <p>In the modern high-rises of New Town, a working AC is essential. <strong class="font-semibold text-gray-800">FixNova Service Centre</strong> provides expert <strong class="font-semibold text-gray-800">AC repair in New Town</strong> to keep your home comfortable. We understand the specific installation and repair needs of split and central ACs often found in complexes like Rosedale, Greenwood, and Uniworld.</p>
+                        <p>We are known for being the best AC service provider in the Rajarhat-New Town belt. Our technicians are trained for brands like Voltas, Daikin, and Hitachi. We offer <strong class="font-semibold text-gray-800">same day AC repair in New Town</strong> to ensure you don't suffer in the heat.</p>
+                    </div>
+                </div>
+            </section>
+
+             <!-- Common Problems -->
+            <section class="py-16 bg-gray-50">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-3xl font-bold text-center mb-12">AC Issues We Fix</h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">No Cooling</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Water Leaking</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Power Issues</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Noise Issues</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Bad Smell</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Gas Refilling</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Remote Faults</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Fan Motor</h3></div>
+                    </div>
+                </div>
+            </section>
+            
+             <!-- Brands & Service Areas -->
+            <section class="py-16 bg-white">
+                <div class="container mx-auto px-4 grid md:grid-cols-2 gap-12">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6 text-center">AC Brands We Service</h3>
+                         <div class="grid grid-cols-3 gap-4 text-center items-center">
+                           <img src="https://placehold.co/150x80/f3f4f6/6b7280?text=Voltas" alt="Voltas AC" class="mx-auto grayscale hover:grayscale-0 transition-all duration-300">
+                           <img src="https://placehold.co/150x80/f3f4f6/6b7280?text=LG" alt="LG AC" class="mx-auto grayscale hover:grayscale-0 transition-all duration-300">
+                           <img src="https://placehold.co/150x80/f3f4f6/6b7280?text=Samsung" alt="Samsung AC" class="mx-auto grayscale hover:grayscale-0 transition-all duration-300">
+                           <img src="https://placehold.co/150x80/f3f4f6/6b7280?text=Hitachi" alt="Hitachi AC" class="mx-auto grayscale hover:grayscale-0 transition-all duration-300">
+                           <img src="https://placehold.co/150x80/f3f4f6/6b7280?text=Daikin" alt="Daikin AC" class="mx-auto grayscale hover:grayscale-0 transition-all duration-300">
+                           <img src="https://placehold.co/150x80/f3f4f6/6b7280?text=Blue+Star" alt="Blue Star AC" class="mx-auto grayscale hover:grayscale-0 transition-all duration-300">
+                        </div>
+                    </div>
+                    <div>
+                         <h3 class="text-2xl font-bold mb-6 text-center">Areas Covered in New Town</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed font-medium">
+                            We are New Town Specialists covering:
+                        </p>
+                        <ul class="text-gray-600 text-sm leading-relaxed list-disc list-inside mt-2 grid grid-cols-2 gap-2">
+                            <li>Action Area I (AA-I)</li>
+                            <li>Action Area II (AA-II)</li>
+                            <li>Action Area III (AA-III)</li>
+                            <li>Rajarhat Main Road</li>
+                            <li>Salt Lake Sector V</li>
+                            <li>Technopolis Area</li>
+                            <li>Uniworld City</li>
+                            <li>Shapoorji Pallonji</li>
+                            <li>Eco Park & Ambuja</li>
+                            <li>DLF Newtown Heights</li>
+                            <li>Rosedale & Greenwood</li>
+                            <li>Chinar Park & City Centre 2</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Booking Form -->
+            <section id="booking-form-ac" class="py-16 form-gradient">
+                 <div class="container mx-auto px-4">
+                    <div class="max-w-2xl mx-auto bg-white p-8 shadow-2xl rounded-lg">
+                        <h2 class="text-3xl font-bold text-center mb-6">Book AC Service in New Town</h2>
+                        <form id="whatsappForm-ac">
+                            <div class="mb-4">
+                                <label for="name-ac" class="block text-gray-700 font-medium mb-2">Full Name</label>
+                                <input type="text" id="name-ac" class="w-full p-3 border border-gray-300 bg-gray-50 rounded-md focus:ring-2 focus:ring-indigo-500" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="phone-ac" class="block text-gray-700 font-medium mb-2">Phone Number</label>
+                                <input type="tel" id="phone-ac" class="w-full p-3 border border-gray-300 bg-gray-50 rounded-md focus:ring-2 focus:ring-indigo-500" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="issue-ac" class="block text-gray-700 font-medium mb-2">Describe Issue & Location</label>
+                                <textarea id="issue-ac" rows="4" class="w-full p-3 border border-gray-300 bg-gray-50 rounded-md focus:ring-2 focus:ring-indigo-500" placeholder="e.g., AC not cooling, Action Area 2..." required></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-green-500 text-white p-4 font-bold text-lg rounded-md cta-btn hover:bg-green-600 hover:shadow-lg transform hover:-translate-y-0.5">Book via WhatsApp</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- Washing Machine Repair Page -->
+        <div id="page-washing-machine" class="page-content">
+            <!-- Hero Section -->
+            <section class="hero-gradient">
+                <div class="container mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h1 class="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">Washing Machine Repair in New Town</h1>
+                        <p class="mt-4 text-lg text-gray-700">Expert service for top load and front load washing machines. Serving Action Area I, II, III and beyond.</p>
+                        <a href="#booking-form-washing-machine" class="mt-8 inline-block bg-indigo-600 text-white px-8 py-3 font-bold text-lg rounded-md cta-btn hover:bg-indigo-700 hover:shadow-xl transform hover:-translate-y-1">Schedule Repair</a>
+                    </div>
+                    <div>
+                        <img src="https://placehold.co/600x400/eef2ff/312e81?text=Washing+Machine+Repair" alt="Washing machine repair service New Town" class="w-full h-auto rounded-lg shadow-2xl">
+                    </div>
+                </div>
+            </section>
+            
+             <!-- Service Overview -->
+            <section class="py-16 bg-white">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-3xl font-bold text-center mb-8">Expert Washing Machine Service</h2>
+                    <div class="max-w-4xl mx-auto text-gray-600 leading-relaxed space-y-4">
+                        <p>FixNova Service Centre offers dedicated <strong class="font-semibold text-gray-800">washing machine repair in New Town</strong>. We handle all major brands including LG, Samsung, IFB, and Bosch. Whether you live in a high-rise or a standalone house in Rajarhat, our team is ready to assist.</p>
+                    </div>
+                </div>
+            </section>
+
+             <!-- Common Problems -->
+            <section class="py-16 bg-gray-50">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-3xl font-bold text-center mb-12">Common Washing Machine Issues</h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Not Starting</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Drum Not Spinning</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Water Not Draining</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Loud Noises</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Water Leaking</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Error Codes</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Door Lock</h3></div>
+                        <div class="bg-white p-6 shadow-lg rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300"><h3 class="font-bold text-lg text-indigo-700">Board Repair</h3></div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Booking Form -->
+            <section id="booking-form-washing-machine" class="py-16 form-gradient">
+                 <div class="container mx-auto px-4">
+                    <div class="max-w-2xl mx-auto bg-white p-8 shadow-2xl rounded-lg">
+                        <h2 class="text-3xl font-bold text-center mb-6">Book Washing Machine Repair</h2>
+                        <form id="whatsappForm-washing-machine">
+                            <div class="mb-4">
+                                <label for="name-washing-machine" class="block text-gray-700 font-medium mb-2">Full Name</label>
+                                <input type="text" id="name-washing-machine" class="w-full p-3 border border-gray-300 bg-gray-50 rounded-md focus:ring-2 focus:ring-indigo-500" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="phone-washing-machine" class="block text-gray-700 font-medium mb-2">Phone Number</label>
+                                <input type="tel" id="phone-washing-machine" class="w-full p-3 border border-gray-300 bg-gray-50 rounded-md focus:ring-2 focus:ring-indigo-500" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="issue-washing-machine" class="block text-gray-700 font-medium mb-2">Describe Issue & Location</label>
+                                <textarea id="issue-washing-machine" rows="4" class="w-full p-3 border border-gray-300 bg-gray-50 rounded-md focus:ring-2 focus:ring-indigo-500" placeholder="e.g., Drum not spinning, near Eco Park..." required></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-green-500 text-white p-4 font-bold text-lg rounded-md cta-btn hover:bg-green-600 hover:shadow-lg transform hover:-translate-y-0.5">Book via WhatsApp</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- Microwave Repair Page -->
+        <div id="page-microwave" class="page-content">
+            <!-- Hero Section -->
+            <section class="hero-gradient">
+                <div class="container mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h1 class="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">Microwave Repair in New Town</h1>
+                        <p class="mt-4 text-lg text-gray-700">Expert repair for microwave ovens in New Town and Rajarhat. We fix heating, turntable, and panel issues quickly.</p>
+                        <a href="#booking-form-microwave" class="mt-8 inline-block bg-indigo-600 text-white px-8 py-3 font-bold text-lg rounded-md cta-btn hover:bg-indigo-700 hover:shadow-xl transform hover:-translate-y-1">Get a Free Quote</a>
+                    </div>
+                    <div>
+                        <img src="https://placehold.co/600x400/fff7ed/9a3412?text=Microwave+Repair" alt="Microwave repair service New Town" class="w-full h-auto rounded-lg shadow-2xl">
+                    </div>
+                </div>
+            </section>
+            
+             <!-- Service Overview -->
+            <section class="py-16 bg-white">
+                <div class="container mx-auto px-4">
+                    <h2 class="text-3xl font-bold text-center mb-8">Best Microwave Repair in New Town</h2>
+                    <div class="max-w-4xl mx-auto text-gray-600 leading-relaxed space-y-4">
+                        <p>FixNova Service Centre is your local choice for <strong class="font-semibold text-gray-800">microwave repair in New Town</strong>. We service all types of ovens: solo, grill, and convection. Our technicians are familiar with the area and carry common parts to fix your appliance on the first visit.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Booking Form -->
+            <section id="booking-form-microwave" class="py-16 form-gradient">
+                 <div class="container mx-auto px-4">
+                    <div class="max-w-2xl mx-auto bg-white p-8 shadow-2xl rounded-lg">
+                        <h2 class="text-3xl font-bold text-center mb-6">Book Microwave Repair</h2>
+                        <form id="whatsappForm-microwave">
+                            <div class="mb-4">
+                                <label for="name-microwave" class="block text-gray-700 font-medium mb-2">Full Name</label>
+                                <input type="text" id="name-microwave" class="w-full p-3 border border-gray-300 bg-gray-50 rounded-md focus:ring-2 focus:ring-indigo-500" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="phone-microwave" class="block text-gray-700 font-medium mb-2">Phone Number</label>
+                                <input type="tel" id="phone-microwave" class="w-full p-3 border border-gray-300 bg-gray-50 rounded-md focus:ring-2 focus:ring-indigo-500" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="issue-microwave" class="block text-gray-700 font-medium mb-2">Describe Issue & Location</label>
+                                <textarea id="issue-microwave" rows="4" class="w-full p-3 border border-gray-300 bg-gray-50 rounded-md focus:ring-2 focus:ring-indigo-500" placeholder="e.g., Not heating, near Technopolis..." required></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-green-500 text-white p-4 font-bold text-lg rounded-md cta-btn hover:bg-green-600 hover:shadow-lg transform hover:-translate-y-0.5">Book via WhatsApp</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-4 py-12">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h4 class="text-xl font-bold mb-4">FixNova Service Centre</h4>
+                    <p class="text-gray-400">Your trusted partner for appliance repairs in New Town and Rajarhat. Committed to fast, reliable service in your neighborhood.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#refrigerator" class="text-gray-400 hover:text-white nav-link-footer" data-page="refrigerator">Refrigerator Repair</a></li>
+                        <li><a href="#ac" class="text-gray-400 hover:text-white nav-link-footer" data-page="ac">AC Repair</a></li>
+                        <li><a href="#washing-machine" class="text-gray-400 hover:text-white nav-link-footer" data-page="washing-machine">Washing Machine Repair</a></li>
+                        <li><a href="#microwave" class="text-gray-400 hover:text-white nav-link-footer" data-page="microwave">Microwave Repair</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Us</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><strong>Phone:</strong> <a href="tel:+919876543210" class="hover:text-white">+91-9876543210</a></li>
+                        <li><strong>WhatsApp:</strong> <a href="https://wa.me/919876543210" target="_blank" class="hover:text-white">+91-9876543210</a></li>
+                        <li><strong>Email:</strong> <a href="mailto:support@fixnova.in" class="hover:text-white">support@fixnova.in</a></li>
+                         <li><strong>Address:</strong> Action Area 1, New Town, Kolkata 700156</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.494v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.323-1.325z"/></svg></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-.424.727-.666 1.561-.666 2.477 0 1.61.82 3.027 2.053 3.848-.764-.024-1.482-.232-2.11-.583v.062c0 2.256 1.605 4.14 3.737 4.568-.39.106-.803.162-1.227.162-.3 0-.593-.028-.877-.082.593 1.85 2.307 3.198 4.34 3.234-1.595 1.25-3.604 1.995-5.786 1.995-.376 0-.747-.022-1.112-.065 2.062 1.323 4.51 2.092 7.14 2.092 8.57 0 13.255-7.098 13.255-13.254 0-.2-.005-.402-.014-.602.91-.658 1.7-1.475 2.323-2.41z"/></svg></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-6 text-center text-gray-500 text-sm">
+                <p>&copy; 2024 FixNova Service Centre. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919876543210?text=Hello%20FixNova%20Service%20Centre,%20I%20need%20help%20with%20my%20appliance%20in%20New%20Town." target="_blank" class="floating-whatsapp bg-green-500 rounded-full p-4 shadow-lg flex items-center justify-center">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-white" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.894 11.892-1.99 0-3.903-.52-5.586-1.456l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.451-4.437-9.887-9.888-9.888-5.452 0-9.888 4.436-9.889 9.888.001 2.228.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01s-.52.074-.792.372c-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+    </a>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const phoneNumber = '919876543210'; 
+
+            // --- Page Navigation Logic ---
+            const navLinks = document.querySelectorAll('.nav-link, .nav-link-footer');
+            const pageContents = document.querySelectorAll('.page-content');
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            function switchPage(pageId) {
+                // Hide all pages
+                pageContents.forEach(page => page.classList.remove('active'));
+                
+                // Show the target page
+                const targetPage = document.getElementById(`page-${pageId}`);
+                if (targetPage) {
+                    targetPage.classList.add('active');
+                } else {
+                    pageContents[0].classList.add('active');
+                }
+
+                // Update active state on nav links
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.dataset.page === pageId) {
+                        link.classList.add('active');
+                    }
+                });
+                
+                // Update page title and meta description
+                updateMeta(pageId);
+
+                // Scroll to top
+                window.scrollTo(0, 0);
+
+                // Close mobile menu
+                mobileMenu.classList.add('hidden');
+            }
+
+            function updateMeta(pageId) {
+                let title = 'FixNova Service Centre - Appliance Repair in New Town, Kolkata';
+                let description = 'FixNova Service Centre offers expert repair services for refrigerators, ACs, washing machines, and microwaves in New Town, Rajarhat, and Action Areas. Call now!';
+                
+                switch(pageId) {
+                    case 'refrigerator':
+                        title = 'Refrigerator Repair in New Town | Fridge Service | FixNova';
+                        description = 'Expert refrigerator repair in New Town, Kolkata. We fix all fridge brands including Samsung & LG. Serving Action Area I, II, III.';
+                        break;
+                    case 'ac':
+                        title = 'AC Repair in New Town | AC Service Centre | FixNova';
+                        description = 'Best AC service in New Town & Rajarhat. We offer same-day AC repair, installation, and gas charging for all high-rise complexes.';
+                        break;
+                    case 'washing-machine':
+                        title = 'Washing Machine Repair in New Town | FixNova Service Centre';
+                        description = 'Professional washing machine repair in New Town. Expert service for LG, Samsung, IFB machines in Action Areas and Rajarhat.';
+                        break;
+                    case 'microwave':
+                        title = 'Microwave Repair in New Town | Oven Repair | FixNova';
+                        description = 'Fast microwave oven repair in New Town. We fix heating issues, turntables, and panels for all major brands locally.';
+                        break;
+                }
+                document.title = title;
+                document.querySelector('meta[name="description"]').setAttribute('content', description);
+            }
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const pageId = link.dataset.page;
+                    history.pushState(null, '', `#${pageId}`);
+                    switchPage(pageId);
+                });
+            });
+
+            window.addEventListener('popstate', () => {
+                const pageId = window.location.hash.substring(1) || 'refrigerator';
+                switchPage(pageId);
+            });
+
+            const initialPageId = window.location.hash.substring(1) || 'refrigerator';
+            switchPage(initialPageId);
+            
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // --- FAQ Accordion Logic ---
+            const faqContainers = document.querySelectorAll('.faq-container');
+            faqContainers.forEach(container => {
+                const faqItems = container.querySelectorAll('.faq-item');
+                faqItems.forEach(item => {
+                    const question = item.querySelector('.faq-question');
+                    question.addEventListener('click', () => {
+                        const currentlyOpen = item.classList.contains('open');
+                        faqItems.forEach(otherItem => {
+                            otherItem.classList.remove('open');
+                        });
+                        if (!currentlyOpen) {
+                            item.classList.add('open');
+                        }
+                    });
+                });
+            });
+            
+            // --- WhatsApp Form Handler ---
+            function handleWhatsAppForm(formId, applianceType) {
+                const form = document.getElementById(formId);
+                if(form){
+                    form.addEventListener('submit', function(e) {
+                        e.preventDefault();
+                        const name = document.getElementById(`name-${applianceType}`).value;
+                        const phone = document.getElementById(`phone-${applianceType}`).value;
+                        const issue = document.getElementById(`issue-${applianceType}`).value;
+
+                        const message = encodeURIComponent(
+                            `New Service Request (New Town)!\n\nAppliance: ${applianceType.replace('-', ' ')}\nName: ${name}\nPhone: ${phone}\nIssue: ${issue}`
+                        );
+                        
+                        const whatsappURL = `https://wa.me/${phoneNumber}?text=${message}`;
+                        window.open(whatsappURL, '_blank');
+                    });
+                }
+            }
+            
+            handleWhatsAppForm('whatsappForm-refrigerator', 'refrigerator');
+            handleWhatsAppForm('whatsappForm-ac', 'ac');
+            handleWhatsAppForm('whatsappForm-washing-machine', 'washing-machine');
+            handleWhatsAppForm('whatsappForm-microwave', 'microwave');
+
+        });
+    </script>
+</body>
+</html>
