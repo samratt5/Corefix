@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-   
+ 
     <script>
         tailwind.config = {
             theme: {
@@ -37,6 +37,86 @@
             backdrop-filter: blur(10px);
         }
     </style>
+    <!-- SEO Schema: LocalBusiness JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Corefix",
+        "description": "Reliable home appliance repair service in New Town Kolkata specializing in AC, Refrigerator, Washing Machine, Microwave, Geyser, Chimney and more.",
+        "url": "https://corefix.com",
+        "telephone": "+919903635055",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Shop No. 112, BA Block(Newtown), Action Area 1B",
+            "addressLocality": "New Town",
+            "addressRegion": "West Bengal",
+            "postalCode": "700156",
+            "addressCountry": "IN"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 22.589975,
+            "longitude": 88.466878
+        },
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+        },
+        "priceRange": "$$",
+        "sameAs": [
+            "https://wa.me/919903635055"
+        ],
+        "serviceType": [
+            "AC Repair",
+            "Refrigerator Repair",
+            "Washing Machine Repair",
+            "Microwave Repair",
+            "Geyser Repair",
+            "Chimney Repair",
+            "RO Water Purifier Repair"
+        ],
+        "areaServed": [
+            {
+                "@type": "Place",
+                "name": "New Town, Kolkata"
+            },
+            {
+                "@type": "Place",
+                "name": "Action Area 1, Kolkata"
+            },
+            {
+                "@type": "Place",
+                "name": "Action Area 2, Kolkata"
+            },
+            {
+                "@type": "Place",
+                "name": "Action Area 3, Kolkata"
+            },
+            {
+                "@type": "Place",
+                "name": "Rajarhat, Kolkata"
+            },
+            {
+                "@type": "Place",
+                "name": "Salt Lake Sector V, Kolkata"
+            }
+        ],
+        "founder": {
+            "@type": "Person",
+            "name": "Corefix Team"
+        }
+    }
+    </script>
 </head>
 <body class="font-sans text-gray-800 bg-gray-50">
     <!-- Sticky Header -->
@@ -97,7 +177,7 @@
         <div class="absolute inset-0 z-0">
             <img src="https://raw.githubusercontent.com/samratt5/airappliances243/refs/heads/main/images/slider/refrigerators.jpg" alt="Home Appliances Repair" class="w-full h-full object-cover opacity-30">
         </div>
-       
+     
         <div class="container mx-auto px-4 relative z-10 text-center md:text-left">
             <div class="max-w-3xl">
                 <span class="bg-brand-accent text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-4 inline-block">New Town's Trusted Choice</span>
@@ -218,66 +298,57 @@
             </div>
         </div>
     </section>
-    <!-- Pricing Section - More Detailed -->
+    <!-- Pricing Section - Updated with WhatsApp Quote Form -->
     <section id="pricing" class="py-16 bg-white">
         <div class="container mx-auto px-4">
             <h2 class="text-3xl font-bold text-center text-brand-dark mb-4">Transparent Pricing</h2>
-            <p class="text-center text-gray-600 mb-2">Inspection/Visit Charge: ₹199 (Adjusted in final bill if repair is done)</p>
-            <p class="text-center text-gray-600 mb-10">All prices are starting rates (labor only). Spare parts charged extra as per requirement.</p>
-           
+            <p class="text-center text-gray-600 mb-10">Inspection/Visit Charge: ₹199 (Adjusted in final bill if repair is done). Get your personalized estimate instantly via WhatsApp – no obligation!</p>
+         
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-                <!-- AC Pricing -->
+                <!-- AC Quote Card -->
                 <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100">
                     <div class="bg-brand-blue text-white p-4 text-center">
                         <h3 class="font-bold text-xl">Air Conditioner</h3>
                     </div>
-                    <div class="divide-y divide-gray-100 text-sm">
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>General Dry Service</span><span class="font-bold text-brand-blue">₹499</span></div>
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>Deep Wet Service (Jet Pump)</span><span class="font-bold text-brand-blue">₹799</span></div>
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>Gas Top-Up (R32/R410A)</span><span class="font-bold text-brand-blue">₹1,200 onwards</span></div>
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>Full Gas Refill</span><span class="font-bold text-brand-blue">₹2,500 - ₹3,500</span></div>
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>Installation (Split)</span><span class="font-bold text-brand-blue">₹1,200</span></div>
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>Uninstallation</span><span class="font-bold text-brand-blue">₹600 - ₹800</span></div>
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>PCB Repair / Capacitor</span><span class="font-bold text-brand-blue">₹800 onwards</span></div>
+                    <div class="p-6 text-center">
+                        <p class="text-sm text-gray-600 mb-4">Get a free quote for repair, service, installation & more.</p>
+                        <a href="https://wa.me/919903635055?text=Hi%20Corefix!%20I%20need%20a%20quote%20for%20Air%20Conditioner%20repair.%20Appliance%3A%20[Split%2FWindow]%0ABrand%3A%20[LG%2FSamsung%2Fetc.]%0AIssue%3A%20[Not%20cooling%2FGas%20leak%2Fetc.]%0AAddress%3A%20[Your%20location]" class="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-bold flex items-center justify-center gap-2 mx-auto w-full max-w-xs transition">
+                            <i class="fa-brands fa-whatsapp"></i> Get AC Quote
+                        </a>
                     </div>
                 </div>
-                
-                <!-- Refrigerator & Washing Machine -->
+              
+                <!-- Refrigerator & Washing Machine Quote Card -->
                 <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100">
                     <div class="bg-brand-blue text-white p-4 text-center">
                         <h3 class="font-bold text-xl">Refrigerator & Washing Machine</h3>
                     </div>
-                    <div class="divide-y divide-gray-100 text-sm">
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>Refrigerator General Check</span><span class="font-bold text-brand-blue">₹399</span></div>
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>Ref Gas Leak Repair / Top-Up</span><span class="font-bold text-brand-blue">₹800 onwards</span></div>
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>Compressor Replacement</span><span class="font-bold text-brand-blue">₹2,000 + parts</span></div>
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>Washing Machine General Service</span><span class="font-bold text-brand-blue">₹399</span></div>
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>Drum / Motor Repair</span><span class="font-bold text-brand-blue">₹800 onwards</span></div>
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>PCB / Inlet Valve</span><span class="font-bold text-brand-blue">₹600 onwards</span></div>
+                    <div class="p-6 text-center">
+                        <p class="text-sm text-gray-600 mb-4">Quick estimate for cooling issues, motor repair, or general service.</p>
+                        <a href="https://wa.me/919903635055?text=Hi%20Corefix!%20I%20need%20a%20quote%20for%20[Refrigerator%2FWashing%20Machine]%20repair.%0AAppliance%3A%20[Model]%0ABrand%3A%20[LG%2FSamsung%2Fetc.]%0AIssue%3A%20[No%20cooling%2FNot%20spinning%2Fetc.]%0AAddress%3A%20[Your%20location]" class="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-bold flex items-center justify-center gap-2 mx-auto w-full max-w-xs transition">
+                            <i class="fa-brands fa-whatsapp"></i> Get Quote
+                        </a>
                     </div>
                 </div>
-                
-                <!-- Other Appliances -->
+              
+                <!-- Other Appliances Quote Card -->
                 <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100">
                     <div class="bg-brand-blue text-white p-4 text-center">
                         <h3 class="font-bold text-xl">Microwave, Geyser, Chimney & RO</h3>
                     </div>
-                    <div class="divide-y divide-gray-100 text-sm">
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>Microwave General Repair</span><span class="font-bold text-brand-blue">₹299</span></div>
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>Magnetron Replacement</span><span class="font-bold text-brand-blue">₹1,200 + parts</span></div>
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>Geyser Element / Thermostat</span><span class="font-bold text-brand-blue">₹399</span></div>
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>Geyser Installation</span><span class="font-bold text-brand-blue">₹500</span></div>
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>Chimney Motor / Cleaning</span><span class="font-bold text-brand-blue">₹499</span></div>
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>RO Service / Filter Change</span><span class="font-bold text-brand-blue">₹399</span></div>
-                        <div class="flex justify-between p-4 hover:bg-gray-50"><span>RO Pump / Membrane</span><span class="font-bold text-brand-blue">₹600 onwards</span></div>
+                    <div class="p-6 text-center">
+                        <p class="text-sm text-gray-600 mb-4">Custom quote for heating, cleaning, or filter replacement services.</p>
+                        <a href="https://wa.me/919903635055?text=Hi%20Corefix!%20I%20need%20a%20quote%20for%20[Microwave%2FGeyser%2FChimney%2FRO]%20repair.%0AAppliance%3A%20[Model]%0ABrand%3A%20[LG%2FSamsung%2Fetc.]%0AIssue%3A%20[Not%20heating%2FLeakage%2Fetc.]%0AAddress%3A%20[Your%20location]" class="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-bold flex items-center justify-center gap-2 mx-auto w-full max-w-xs transition">
+                            <i class="fa-brands fa-whatsapp"></i> Get Quote
+                        </a>
                     </div>
                 </div>
             </div>
-            
+          
             <div class="mt-10 bg-gray-100 rounded-xl p-6 text-center max-w-4xl mx-auto">
                 <p class="text-gray-700 font-medium mb-2">Note:</p>
                 <p class="text-gray-600 text-sm">
-                    • Prices are indicative and may vary based on appliance model, brand, and exact fault.<br>
+                    • Prices vary based on appliance model, brand, and exact fault.<br>
                     • We provide a free quote after inspection – no obligation.<br>
                     • All spare parts come with manufacturer warranty.<br>
                     • Annual Maintenance Contracts (AMC) available – contact for customized plans.
@@ -292,7 +363,7 @@
                 <div class="md:w-1/2">
                     <h2 class="text-3xl font-bold text-brand-dark mb-6">Service Areas</h2>
                     <p class="mb-4 text-gray-600">We proudly serve New Town Kolkata and nearby localities with fast response times.</p>
-                   
+                 
                     <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
                         <div class="flex items-center gap-2 text-gray-700 bg-gray-100 p-2 rounded"><i class="fa-solid fa-location-dot text-red-500"></i> New Town</div>
                         <div class="flex items-center gap-2 text-gray-700 bg-gray-100 p-2 rounded"><i class="fa-solid fa-location-dot text-red-500"></i> Action Area 1</div>
@@ -321,7 +392,7 @@
                     <ul class="space-y-3 text-gray-400">
                         <li class="flex items-start gap-3">
                             <i class="fa-solid fa-location-dot mt-1 text-brand-accent"></i>
-                            <span>New Town, Kolkata, West Bengal</span>
+                            <span>Shop No. 112, BA Block(Newtown), Action Area 1B, Newtown, New Town, West Bengal 700156</span>
                         </li>
                         <li class="flex items-center gap-3">
                             <i class="fa-solid fa-phone text-brand-accent"></i>
